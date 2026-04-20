@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/farisbhff/to-do-list",
+  "homepage": "https://github.com/Faris-BHFF/to-do-list",
   "scripts": {
     "start": "serve -s dist -l $PORT",
     "dev": "vite",
