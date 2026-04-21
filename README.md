@@ -17,7 +17,7 @@
     ```bash    
     git init
     git add .
-    git commit -m "first commit"
+    git commit -m "To-do-list app"
     git branch -M main
     git remote add origin "vaš repository"
     git push -u origin main
